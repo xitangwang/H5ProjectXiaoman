@@ -1,0 +1,16 @@
+{
+  "name": "小满的小房间",
+  "short_name": "小满",
+  "icons": [
+    {
+      "src": "/icon/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "theme_color": "#bfc0bc",
+  "background_color": "#bfc0bc",
+  "display": "standalone",
+  "start_url": "/"
+}

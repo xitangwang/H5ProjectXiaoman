@@ -1,0 +1,14 @@
+{
+  "name": "h5project3-xiaoman-personal-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "start:bg": "node scripts/start-server.mjs",
+    "build:xiaoman": "node scripts/build-xiaoman-site.mjs",
+    "regenerate:html": "node scripts/regenerate-html.mjs && node scripts/build-xiaoman-site.mjs",
+    "download": "node scripts/download-site.mjs",
+    "test:smoke": "node scripts/smoke-xiaoman-site.mjs"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "routes": [
+    "/",
+    "/about",
+    "/room/bedside",
+    "/room/desk",
+    "/room/window",
+    "/room/rug",
+    "/room/drawer",
+    "/room/record-player"
+  ],
+  "localAssets": [
+    "/assets/xiaoman/ai-photo-01.jpg",
+    "/assets/xiaoman/ai-photo-02.jpg",
+    "/assets/xiaoman/avatar.jpg",
+    "/assets/xiaoman/cat-01.jpg",
+    "/assets/xiaoman/cat-02.jpg",
+    "/assets/xiaoman/dali-01.jpg",
+    "/assets/xiaoman/dali-azhen.jpg",
+    "/assets/xiaoman/henry-01.jpg",
+    "/assets/xiaoman/room-01.jpg",
+    "/assets/xiaoman/room-02.jpg",
+    "/assets/xiaoman/room-03.jpg",
+    "/assets/xiaoman/shenzhen-work.jpg",
+    "/assets/xiaoman/singing-01.mp4",
+    "/assets/xiaoman/travel-guizhou.jpg",
+    "/assets/xiaoman/travel-hainan-01.jpg",
+    "/assets/xiaoman/travel-hainan-02.jpg",
+    "/assets/xiaoman/travel-shanghai.jpg",
+    "/assets/xiaoman/ukulele-01.mp4",
+    "/assets/xiaoman/university-scholarship.jpg",
+    "/fonts/FuturaNowHeadline-CnXBd.woff2",
+    "/fonts/Inter-Medium.woff2",
+    "/icon/favicon.svg",
+    "/icon/site.webmanifest",
+    "/xiaoman-site.css",
+    "/xiaoman-site.js"
+  ],
+  "sanityFiles": [],
+  "muxIds": []
+}

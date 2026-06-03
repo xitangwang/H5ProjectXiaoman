@@ -1,0 +1,14 @@
+.DS_Store
+
+# Local run state
+mirror/server.pid
+mirror/server.log
+mirror/.mux-tmp/
+
+# Browser/test scratch output
+.playwright-cli/
+.superpowers/
+output/
+
+# Dependency folders, if installed later
+node_modules/
